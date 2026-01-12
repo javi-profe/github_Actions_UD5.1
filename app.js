@@ -12,6 +12,7 @@ const animals = {
     "bird": "tweet",
     "duck": "quack",
     "snake": "hiss",
+    "cow": "moo"
 };
 
 function getAnimal() {
