@@ -10,7 +10,8 @@ const animals = {
     "frog": "croak",
     "lion": "roar",
     "bird": "tweet",
-    "duck": "quack"
+    "duck": "quack",
+    "snake": "hiss",
 };
 
 function getAnimal() {
