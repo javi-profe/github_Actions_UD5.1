@@ -3,13 +3,13 @@ const _ = require('underscore');
 
 const port = process.env.PORT || 3000;
 const animals = {
-    "cat": "meow",
-    "dog": "bark",
-    "eel": "hiss",
-    "bear": "growl",
-    "frog": "croak",
-    "lion": "roar",
-    "bird": "tweet"
+  "cat": "meow",
+  "dog": "bark",
+  "eel": "hiss",
+  "bear": "growl",
+  "frog": "croak",
+  "lion": "roar",
+  "bird": "tweet",
 };
 
 function getAnimal() {
